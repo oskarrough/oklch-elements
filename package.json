@@ -1,0 +1,26 @@
+{
+	"name": "oklch-components",
+	"version": "1.0.0",
+	"type": "module",
+	"description": "Standalone OKLCH color picker custom elements",
+	"main": "./src/oklch-components.js",
+	"scripts": {
+		"dev": "bun --hot src/*.html",
+		"build": "bun build src/index.html --outdir=dist",
+		"check": "biome check"
+	},
+	"keywords": [
+		"oklch",
+		"color-picker",
+		"web-components",
+		"custom-elements"
+	],
+	"license": "MIT",
+	"dependencies": {
+		"culori": "^4.0.2"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.3.0",
+		"bun-types": "latest"
+	}
+}
